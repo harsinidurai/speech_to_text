@@ -1,0 +1,9 @@
+flask==3.0.3
+flask-cors==4.0.1
+numpy==1.26.4
+sounddevice==0.5.5
+scipy==1.11.4
+pyserial==3.5
+openai-whisper
+torch
+torchaudio

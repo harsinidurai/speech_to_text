@@ -1,0 +1,7 @@
+backend/venv/
+venv/
+ml_model_export/
+__pycache__/
+*.pyc
+node_modules/
+.env
